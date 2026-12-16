@@ -1,6 +1,6 @@
 import os
 
-TEXT = """SUBJECT - pick 1 (keep under 40 characters for phones):
+TEXT = """SUBJECT - pick 1 (trim the filled line to 40 characters for phones):
 1) [Company] + [trigger in 3 words]?
 2) How [peer company] got [result + number]
 3) Quick fix for [pain in 3 words]?
@@ -17,7 +17,7 @@ CTA: Open to a 12-min look Tue 10:00 or Thu 14:00? Reply 1 or 2 and I will send 
 
 FOLLOW-UP (day 3): Hi [First name] - quick add: [peer company] saw [new proof: 18% more replies in week 1]. Same 12-min slot Tue or Thu work?
 
-FILL GUIDE: trigger = one dated fact; number = one measured result; swap [product in 4 words] and Tue/Thu times to fit any product and your calendar."""
+FILL GUIDE: trigger = one dated fact; number = one measured result; swap [product in 4 words] and Tue/Thu times to fit any product and your calendar. Never send with [brackets] left: fill each one or delete that line."""
 
 
 def main():
